@@ -36,3 +36,8 @@ https://lxcswlp.github.io/seendfirstindex/eye-crimson/
 
 纯静态单文件页面，无依赖、无后端：一个 `<canvas>` 按 168×74 网格逐字符渲染，
 球面受光、眼睑阴影、虹膜放射纤维、瞳孔深井与角膜高光全部由代码实时算出。
+
+## 爱发电
+
+我的爱发电主页：https://afdian.com/a/nuyoah-ascii
+原创 ASCII 动态字符动画代码包（星云漩涡 / 雨夜城市 / 心电波形）在此出售：https://afdian.com/item/63310e0affec11f18449525400c8052f
